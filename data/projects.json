@@ -20,9 +20,9 @@
       ]
     },
     {
-      "title": "PolicyGRID: Causal discovery for adaptive policy optimization in embodied agents (student abstract)",
+      "title": "PolicyGRID: Causal discovery for adaptive policy optimization in embodied agents",
       "authors": "<b>T. Ehsan</b>, S. Xia, and J. Ortiz",
-      "venue": "AAAI 2026",
+      "venue": "AAAI 2026 (student abstract)",
       "links": [
         { "text": "Abstract", "url": "https://ojs.aaai.org/index.php/AAAI/article/view/42214" },
         { "text": "Poster", "url": "https://underline.io/lecture/138687-policygrid-causal-discovery-for-adaptive-policy-optimization-in-embodied-agents-student-abstract" }]
@@ -30,7 +30,7 @@
     {
       "title": "PolicyGRID: Acting to understand, understanding to act",
       "authors": "<b>T. Ehsan</b>, S. Xia, and J. Ortiz",
-      "venue": "NeurIPS 2025 Workshop on Embodied World Models",
+      "venue": "NeurIPS 2025 <a href='https://embodied-world-models.github.io/' target='_blank'>Workshop on Embodied World Models for Decision Making</a>",
       "links": [
         { "text": "Paper", "url": "https://openreview.net/forum?id=SqaOyB89rE" }
       ]
