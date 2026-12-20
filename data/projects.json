@@ -3,7 +3,7 @@
     {
       "title": "Act, Validate, Adapt: Closing the Causal Discovery-Control Loop",
       "authors": "<b>T. Ehsan</b>, S. Xia, and J. Ortiz",
-      "venue": "NeurIPS 2026 (to appear)",
+      "venue": "NeurIPS 2026 (main track)",
       "links": [
         { "text": "Paper", "url": "https://openreview.net/forum?id=OdP0tR9M9Z" },
         { "text": "Project Page", "url": "https://ortiz.rutgers.edu/projects/policygrid/" }
