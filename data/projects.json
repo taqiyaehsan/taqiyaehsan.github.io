@@ -5,6 +5,7 @@
       "authors": "<b>T. Ehsan</b>, S. Xia, and J. Ortiz",
       "venue": "NeurIPS 2026 (to appear)",
       "links": [
+        { "text": "Paper", "url": "https://openreview.net/forum?id=OdP0tR9M9Z" },
         { "text": "Project Page", "url": "https://ortiz.rutgers.edu/projects/policygrid/" }
       ]
     },
